@@ -1,19 +1,3 @@
- # Welcome to the Al-AsrVim wiki!
-
-# Al-‘Asr_vim
-
-Vim documentation for help
-
-## Features
-
-Can be used as vs-code alternative
-
-- Packer
-- LSP
-- Syntax Highlight
-- Formatting
-- Customization
-
 ### Quick Help
 
 ---
